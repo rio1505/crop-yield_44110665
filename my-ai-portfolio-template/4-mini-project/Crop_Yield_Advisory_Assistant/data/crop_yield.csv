@@ -1,0 +1,14 @@
+
+farm_id,district,crop,season,rainfall_mm,fertilizer_kg,yield_qtl
+F001,Salem,Rice,Kharif,850,120,32
+F002,Salem,Rice,Kharif,780,110,28
+F003,Salem,Rice,Kharif,900,130,35
+F004,Salem,Maize,Rabi,450,80,24
+F005,Salem,Maize,Rabi,500,90,27
+F006,Salem,Maize,Rabi,400,75,20
+F007,Madurai,Cotton,Kharif,600,100,18
+F008,Madurai,Cotton,Kharif,650,110,22
+F009,Madurai,Cotton,Kharif,550,95,15
+F010,Madurai,Rice,Kharif,950,125,38
+F011,Madurai,Rice,Kharif,880,115,33
+F012,Madurai,Rice,Kharif,920,120,36
